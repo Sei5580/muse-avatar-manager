@@ -17,7 +17,7 @@ Museのアバター（名前・見た目・口調・呼び方）を複数作っ�
 次の文章をコピーして、自分のMuseに送ってください。
 
 ```text
-GitHubの https://github.com/Sei5580/avatar-manager を私のスペースに取り込んでください。
+GitHubの https://github.com/Sei5580/muse-avatar-manager を私のスペースに取り込んでください。
 FOR-MUSE.md に従って、切替リクエストを処理するための運用ルールを取り込み、動作を確認してください。
 追加のインストールやログインが必要な機能は、設定する前に提案してください。
 ```
